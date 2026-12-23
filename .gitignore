@@ -1,0 +1,19 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Test results
+[TestR]esults/
+
+# NuGet
+*.nupkg
+
+# Local configuration
+appsettings.Development.json
